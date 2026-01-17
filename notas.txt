@@ -1,0 +1,11 @@
+Comandos abreviados
+
+! + TAB             inserta estructura basica
+
+MAYUS + ALT + ⬇️    Duplicar linea
+ALT + ⬇️             Desplazar linea
+ALT + L ALT + O     Abrir en el navegador
+CTRL + ñ            Abrir terminal
+CTRL + TAB          Siguiente pestaña
+CTRL + MAYUS + TAB  Pestaña anterior
+

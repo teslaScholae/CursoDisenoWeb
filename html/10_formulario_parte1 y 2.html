@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios</title>
+</head>
+<body>
+    <form action="" name="contacto" method="" id="contacto">
+        <label for = "nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre">
+        <!-- otros atributos: value, readonly, disabled, size, maxlength -->
+         <!-- atributos:
+           Atributo id
+        📌 ¿Qué es?
+
+        Es un identificador único dentro de toda la página HTML.
+
+            👉 No puede repetirse en el mismo documento.
+
+        📌 ¿Para qué se usa?
+
+        Principalmente para:
+
+        Manipular elementos con JavaScript
+
+        Aplicar estilos con CSS
+
+        Asociar un <label> a un control
+
+            Usos comunes
+            ✅ JavaScript
+            document.getElementById("email").value;
+
+            ✅ CSS
+            #email {
+            border: 2px solid blue;
+            }
+
+            ✅ Label
+            <label for="email">Correo:</label>
+            <input type="text" id="email">
+
+
+            📌 Resumen
+
+            Único
+
+            Visible solo para frontend
+
+            No se envía al servidor
+
+
+            Atributo name
+            📌 ¿Qué es?
+
+            Es el nombre del campo que se envía al servidor cuando se envía el formulario.
+
+            👉 Puede repetirse (por ejemplo en radio buttons o checkboxes).
+
+            📌 ¿Para qué se usa?
+
+            Envío de datos al backend
+
+            Lectura de valores en Node.js, PHP, ASP.NET, etc.
+
+            📌 Ejemplo
+            <input type="text" name="email">
+
+            📌 Envío del formulario
+            <form method="post" action="/login">
+            <input type="text" name="email">
+            <input type="password" name="password">
+            <button type="submit">Enviar</button>
+            </form>
+
+
+            📤 Datos enviados
+
+            email=usuario@mail.com
+            password=12345
+
+
+            📌 Resumen
+
+            Se usa en backend
+
+            Se envía en el submit
+
+            No tiene que ser único
+        
+         -->
+        <br><br>
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" rows="4" cols="50" placeholder="Escribe tu mensaje aquí"></textarea>
+        <!-- otros atributos: readonly, disabled, maxlength, wrap -->
+        <br><br>
+
+        <label for="pais">Pais:</label>
+        <select name="pais" id="pais">
+            <option value="mexico">México</option>
+            <option value="españa">España</option>
+            <option value="colombia">Colombia</option>
+        </select>
+
+        <br><br>
+        
+        <label>Idioma:</label>
+        <input type="radio" id="español" value="español" name="idioma"><label for="español">Español</label>
+        <input type="radio" id="ingles" value="ingles" name="idioma"><label for="ingles">Inglés</label>
+        <br><br>
+        
+        <input type="checkbox" id="terminos" name="terminos">
+        <label for="terminos">
+            Acepto los términos y condiciones
+        </label>
+        <br>
+        <br>
+        <label for="lenguajes[]">Lenguajes</label><br>
+        <!-- Checkbox múltiples (muy común) -->
+
+        <label><input type="checkbox" name="lenguajes[]" value="html">HTML</label>
+        <label><input type="checkbox" name="lenguajes[]" value="css">CSS</label>
+        <label><input type="checkbox" name="lenguajes[]" value="js">JavaScript</label>
+        
+<br>
+<br>
+        <input type="submit" value="Enviar datos"> 
+    </form>
+</body>
+</html>
